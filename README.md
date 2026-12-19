@@ -24,7 +24,6 @@ The dataset includes historical records of visa applications with features such 
 - **`full_time_position`**: Whether the position is full-time (`Y`/`N`).
 - **`case_status`**: Target variable indicating whether the visa was **Certified** or **Denied**.
 
-*(Note: Adjust or remove any column names above if your specific dataset schema differs.)*
 
 ## 🛠️ Tech Stack & Libraries
 - **Language:** Python 3.x
@@ -33,7 +32,6 @@ The dataset includes historical records of visa applications with features such 
 - **Environment:** Jupyter Notebook
 
 ## 📊 Key Insights & Findings
-*(Customize these bullet points with the exact numbers from your analysis)*
 - **Education Impact:** Applicants with a Master's or Doctorate degree showed significantly higher approval rates compared to those with only a High School diploma.
 - **Work Experience:** Prior job experience positively correlates with visa certification.
 - **Regional Trends:** Certain employment regions exhibited higher application volumes and distinct approval patterns.
